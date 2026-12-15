@@ -8,7 +8,7 @@ redirect_from:
 ---
 
 <p align="justify">
-I am a Ph.D. candidate at the <b>School of Computer Science and Technology, Shandong University (SDU)</b>, Class of 2022. I am a member of the <a href="https://bc.sdu.edu.cn/">Blockchain and Distributed Security Lab</a>, where I am privileged to be advised by <a href="http://minghuixu.com/">Prof. Minghui Xu</a> and <a href="https://scholar.google.com/citations?user=O1yGhH0AAAAJ&hl=en&oi=ao">Prof. Xiuzhen Cheng</a>.
+I am a Ph.D. candidate at the <b>School of Computer Science and Technology, Shandong University (SDU)</b>, Class of 2022. I am a member of the <a href="https://bc.sdu.edu.cn/">Blockchain and Distributed Security Lab</a>, where I am privileged to be advised by <a href="http://minghuixu.com/">Prof. Minghui Xu</a> and <a href="https://scholar.google.com/citations?user=O1yGhH0AAAAJ&hl=en&oi=ao">Prof. Xiuzhen Cheng</a>. Upon graduation, I will join <a href="https://peng-zhe.github.io/">Prof. Zhe Peng</a>'s research group at <b>The Hong Kong Polytechnic University (PolyU)</b> as a Postdoctoral Fellow.
 </p>
 
 <div style="margin-bottom: 20px;">
@@ -58,6 +58,16 @@ My goal is to understand the performance characteristics, fundamental limits, an
 # <i class="fa fa-bullhorn"></i> News
 
 <div style="max-height: 280px; overflow-y: auto; padding: 10px; border: 1px solid #eee; border-radius: 8px;">
+
+  <div style="display: flex; margin-bottom: 15px; align-items: flex-start;">
+    <span style="background: #2f6f8f; color: white; padding: 2px 8px; border-radius: 4px; font-size: 0.8em; margin-right: 15px;">2026.11</span>
+    <div style="flex: 1;">🎉 Paper <i>"Achieving Practical BFT Consensus in Communication-Constrained Wireless Networks"</i> published in <b>IEEE ToN 2026</b>.</div>
+  </div>
+
+  <div style="display: flex; margin-bottom: 15px; align-items: flex-start;">
+    <span style="background: #3d7a6e; color: white; padding: 2px 8px; border-radius: 4px; font-size: 0.8em; margin-right: 15px;">2026.11</span>
+    <div style="flex: 1;">🎉 Paper <i>"Toward Practical Asynchronous BFT Consensus in Communication-Constrained Wireless Networks"</i> published in <b>IEEE JSAC 2026</b>.</div>
+  </div>
 
   <div style="display: flex; margin-bottom: 15px; align-items: flex-start;">
     <span style="background: #355c8a; color: white; padding: 2px 8px; border-radius: 4px; font-size: 0.8em; margin-right: 15px;">2026.04</span>
@@ -143,6 +153,26 @@ My goal is to understand the performance characteristics, fundamental limits, an
 </div>
 
 <h3 style="border-bottom: none;">Journal Articles</h3>
+<div style="padding: 15px; border: 1px solid #efefef; border-radius: 8px; margin-bottom: 15px; transition: 0.3s;" onmouseover="this.style.boxShadow='0 4px 8px rgba(0,0,0,0.1)'" onmouseout="this.style.boxShadow='none'">
+  <div style="font-weight: bold; font-size: 1.1em;">Achieving Practical BFT Consensus in Communication-Constrained Wireless Networks</div>
+  <div style="margin: 5px 0;"><b>Shuo Liu</b>, Hechuan Guo, Guangyong Shang, Zhen Ma, Jiezhi Chen, Yuezhou Zheng, Yifei Zou, Wangjie Qiu, Gang Qu, Xiuzhen Cheng, Minghui Xu</div>
+  <i>IEEE Transactions on Networking, 2026</i> <br>
+  <div style="margin-top: 8px;">
+    <span style="background: #cc0000; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em;">CCF A</span>
+    <a href="https://ieeexplore.ieee.org/abstract/document/11793867/" style="text-decoration:none;"><span style="background: #b31b1b; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; margin-left: 5px;"><i class="fa fa-file-pdf"></i> PDF</span></a>
+  </div>
+</div>
+
+<div style="padding: 15px; border: 1px solid #efefef; border-radius: 8px; margin-bottom: 15px; transition: 0.3s;" onmouseover="this.style.boxShadow='0 4px 8px rgba(0,0,0,0.1)'" onmouseout="this.style.boxShadow='none'">
+  <div style="font-weight: bold; font-size: 1.1em;">Toward Practical Asynchronous BFT Consensus in Communication-Constrained Wireless Networks</div>
+  <div style="margin: 5px 0;"><b>Shuo Liu</b>, Hechuan Guo, Jiezhi Chen, Minghui Xu, Xiuzhen Cheng, Zhen Ma, Guangyong Shang</div>
+  <i>IEEE Journal on Selected Areas in Communications, 2026</i> <br>
+  <div style="margin-top: 8px;">
+    <span style="background: #cc0000; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em;">CCF A</span>
+    <a href="https://ieeexplore.ieee.org/abstract/document/11770269" style="text-decoration:none;"><span style="background: #b31b1b; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.8em; margin-left: 5px;"><i class="fa fa-file-pdf"></i> PDF</span></a>
+  </div>
+</div>
+
 <div style="padding: 15px; border: 1px solid #efefef; border-radius: 8px; margin-bottom: 15px; transition: 0.3s;" onmouseover="this.style.boxShadow='0 4px 8px rgba(0,0,0,0.1)'" onmouseout="this.style.boxShadow='none'">
   <div style="font-weight: bold; font-size: 1.1em;">CloudChain: A Cloud Blockchain Using Shared Memory Consensus and RDMA</div>
   <div style="margin: 5px 0;">Minghui Xu, <b>Shuo Liu</b>, Dongxiao Yu, Xiuzhen Cheng, et al.</div>
